@@ -1,0 +1,17 @@
+# Python env / libs
+Lib/
+env/
+venv/
+.venv/
+Scripts/
+__pycache__/
+
+# Big binaries
+*.pyd
+*.dll
+*.so
+
+# Other common ignores
+*.log
+*.pyc
+.DS_Store
